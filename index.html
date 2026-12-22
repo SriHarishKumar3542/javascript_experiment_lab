@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Record Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Student Record Explorer</h1>
+        <p>Manage and explore student records easily</p>
+    </header>
+
+    <main>
+
+        <!-- Student Statistics -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Mark</h3>
+                <p id="averageMark">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Highest Mark</h3>
+                <p id="highestMark">0</p>
+            </div>
+
+        </section>
+
+        <!-- Add Student Section -->
+        <section class="student-form">
+
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName"
+                       placeholder="Enter student name" required>
+
+                <label for="studentSubject">Subject</label>
+                <input type="text" id="studentSubject"
+                       placeholder="Enter subject" required>
+
+                <label for="studentMark">Mark</label>
+                <input type="number" id="studentMark"
+                       placeholder="Enter mark"
+                       min="0" max="100" required>
+
+                <button type="submit">Add Student</button>
+
+            </form>
+
+        </section>
+
+        <!-- Student Records Section -->
+        <section class="records">
+
+            <h2>Student Records</h2>
+
+            <input type="text" id="searchInput"
+                   placeholder="Search by name or subject">
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Subject</th>
+                            <th>Mark</th>
+                            <th>Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+                        <!-- Student records will appear here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="emptyMessage">No student records available.</p>
+
+        </section>
+
+        <!-- File Management Section -->
+        <section class="file-management">
+
+            <h2>File Management</h2>
+
+            <button id="exportBtn">Export JSON</button>
+
+            <label for="importFile" class="import-button">
+                Import JSON
+            </label>
+
+            <input type="file" id="importFile"
+                   accept=".json,application/json" hidden>
+
+            <button id="resetBtn">Reset Sample Data</button>
+
+            <p id="statusMessage"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>JavaScript Experiment Lab | Full Stack Development</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
