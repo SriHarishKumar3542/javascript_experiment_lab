@@ -1,0 +1,285 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f3efff;
+    color: #30244d;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(120deg, #30105e, #6826a5, #9146cf);
+    color: white;
+    text-align: center;
+    padding: 48px 20px;
+    border-bottom: 5px solid #c49aff;
+}
+
+header h1 {
+    font-size: 34px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e8d9ff;
+    font-size: 15px;
+}
+
+/* Main area */
+main {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 22px;
+}
+
+/* Statistics */
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    padding: 28px;
+    border-radius: 16px;
+    text-align: left;
+    background: white;
+    border: 1px solid #e8dcff;
+    box-shadow: 0 8px 24px rgba(73, 35, 120, 0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card:nth-child(1) {
+    border-top: 5px solid #8b5cf6;
+}
+
+.stat-card:nth-child(2) {
+    border-top: 5px solid #d946ef;
+}
+
+.stat-card:nth-child(3) {
+    border-top: 5px solid #0ea5a4;
+}
+
+.stat-card h3 {
+    color: #796b91;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.stat-card p {
+    color: #54218a;
+    font-size: 38px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* Content cards */
+.student-form,
+.records,
+.file-management {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 28px;
+    border: 1px solid #e8dcff;
+    box-shadow: 0 8px 25px rgba(73, 35, 120, 0.06);
+}
+
+section h2 {
+    color: #54218a;
+    font-size: 21px;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #eee5ff;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    color: #594475;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ded0f5;
+    border-radius: 9px;
+    background: #faf7ff;
+    color: #30244d;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #9333ea;
+    box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.14);
+    background: white;
+}
+
+form button {
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+/* Buttons */
+button,
+.import-button {
+    background: linear-gradient(120deg, #7133b8, #9333ea);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+button:hover,
+.import-button:hover {
+    background: #54218a;
+    transform: translateY(-2px);
+}
+
+/* Search */
+#searchInput {
+    margin-bottom: 20px;
+}
+
+/* Table */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 11px;
+    border: 1px solid #e8dcff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee8f7;
+    font-size: 14px;
+}
+
+th {
+    background: #54218a;
+    color: white;
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8f4ff;
+}
+
+tbody tr:hover {
+    background: #eee4ff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Delete button */
+td button {
+    background: #e84b75;
+    padding: 7px 13px;
+    font-size: 12px;
+}
+
+td button:hover {
+    background: #c62855;
+}
+
+/* Empty message */
+#emptyMessage {
+    text-align: center;
+    color: #9585aa;
+    padding: 22px;
+}
+
+/* File management */
+.file-management button {
+    margin: 5px;
+}
+
+.import-button {
+    background: #6750a4;
+    margin: 5px;
+}
+
+.import-button:hover {
+    background: #4c3882;
+}
+
+#resetBtn {
+    background: #dc4770;
+}
+
+#resetBtn:hover {
+    background: #b92c55;
+}
+
+#statusMessage {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #7133b8;
+}
+
+/* Footer */
+footer {
+    background: #30105e;
+    color: #e8d9ff;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+    .statistics {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 0 13px;
+    }
+
+    .student-form,
+    .records,
+    .file-management {
+        padding: 19px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
